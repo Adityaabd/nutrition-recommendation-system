@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nutrition Recommendation System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="box">
+        <h1>Nutrition Recommendation System</h1>
+        <form action="/predict" method="post">
+            <input type="text" name="craving" placeholder="Enter your craving" required>
+            <button type="submit">Recommend</button>
+        </form>
+
+        {% if result %}
+            <h3>{{ result }}</h3>
+        {% endif %}
+    </div>
+</body>
+</html>
